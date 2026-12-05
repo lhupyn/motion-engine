@@ -118,12 +118,12 @@
     "AU1": {
       "max": 0.6,
       "beatMax": 0.8,
-      "note": "inner brow: 0.6 is the classic sad and pleading brow (owner); higher reads tented; real p99 0.52"
+      "note": "inner brow: 0.6 is the classic sad and pleading brow; higher reads tented"
     },
     "AU2": {
       "max": 0.5,
       "beatMax": 0.8,
-      "note": "outer brow: above 0.5 held looks startled; real p99 0.49"
+      "note": "outer brow: above 0.5 held looks startled"
     },
     "AU4": {
       "max": 0.5,
@@ -148,7 +148,7 @@
     "AU9": {
       "max": 0.6,
       "beatMax": 0.9,
-      "note": "barely visible on this rig; real p99 0.25"
+      "note": "barely visible on this rig"
     },
     "AU10": {
       "max": 0.5,
@@ -162,13 +162,12 @@
     },
     "AU14": {
       "max": 0.4,
-      "beatMax": 0.6,
-      "note": "real p99 0.37"
+      "beatMax": 0.6
     },
     "AU15": {
       "max": 0.6,
       "beatMax": 0.6,
-      "note": "the classic sad frown goes to 0.6 (owner); cartoon pout above; real p99 0.30 (iPhone under-reports)"
+      "note": "the classic sad frown goes to 0.6; cartoon pout above"
     },
     "AU16": {
       "max": 0.2,
@@ -193,7 +192,7 @@
     "AU20": {
       "max": 0.25,
       "beatMax": 0.5,
-      "note": "real p99 0.18; widens the 'aa' teeth band"
+      "note": "widens the 'aa' teeth band"
     },
     "AU22": {
       "max": 0.15,
@@ -202,8 +201,7 @@
     },
     "AU23": {
       "max": 0.3,
-      "beatMax": 0.5,
-      "note": "real p99 0.27"
+      "beatMax": 0.5
     },
     "AU24": {
       "max": 0.2,

@@ -353,10 +353,10 @@ describe('Body', () => {
   });
 });
 
-// Chrome added structuredClone in 98 (2022). On Chrome 94/97 for Android,
-// DoaCam's avatar failed to boot ("structuredClone is not defined", 25 reports
-// in a week of November 2026). Registration must not need it, and must build
-// the very same animations without it — holds (Infinity) included.
+// Chrome added structuredClone in 98 (2022); on older Android Chromes the avatar
+// failed to boot ("structuredClone is not defined"). Registration must not need
+// it, and must build the very same animations without it — holds (Infinity)
+// included.
 describe('Body without structuredClone (Chrome < 98)', () => {
   const register = () => {
     const a = fakeAdapter();
